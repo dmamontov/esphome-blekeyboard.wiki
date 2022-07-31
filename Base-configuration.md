@@ -46,7 +46,7 @@ ble_keyboard.press:
 ```
 
 * **id** (Required, string): Component ID;
-* **code** (Required, int): Key code.
+* **code** (Required, int): [Key code](wiki/Keys).
 
 #### ble_keyboard.release
 
