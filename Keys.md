@@ -1,4 +1,4 @@
-### Keys
+### Default
 | Key              | Code |
 |------------------|:----:|
 | KEY_LEFT_CTRL    | 0x80 |
@@ -66,7 +66,7 @@
 | KEY_NUM_ENTER    | 0xE0 |
 | KEY_NUM_PERIOD   | 0xEB |
 
-### Media keys
+### Media
 | Key                                      |   Code   |
 |------------------------------------------|:--------:|
 | KEY_MEDIA_NEXT_TRACK                     |  {1, 0}  |
