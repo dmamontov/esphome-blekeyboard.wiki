@@ -16,3 +16,4 @@ Custom [esphome](https://esphome.io/) component to implement a virtual BLE keybo
   - [Default](wiki/Keys#default)
   - [Media](wiki/Keys#media)
 - [Entities](wiki/Entities)
+- [Example](https://github.com/dmamontov/esphome-blekeyboard/blob/main/blekeyboard.yaml)
