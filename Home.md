@@ -4,9 +4,10 @@ Custom [esphome](https://esphome.io/) component to implement a virtual BLE keybo
 
 ## More info
 
-- [Install](wiki/Install)
-- [Config](wiki/Config)
-- [Entities](wiki/Entities)
-- [Performance](wiki/Performance)
-- [Diagnostics](wiki/Diagnostics)
-- [FAQ](wiki/FAQ)
+- [Base configuration](wiki/Base-configuration)
+  - [Adding a component](wiki/Base-configuration#adding-a-component)
+  - [Configuration](wiki/Base-configuration#configuration)
+  - [Actions](wiki/Base-configuration#actions)
+    - [ble_keyboard.print](wiki/Base-configuration#ble_keyboardprint)
+    - [ble_keyboard.press](wiki/Base-configuration#ble_keyboardpress)
+    - [ble_keyboard.release](wiki/Base-configuration#ble_keyboardrelease)
