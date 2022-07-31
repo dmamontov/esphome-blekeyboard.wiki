@@ -1,0 +1,1 @@
+Below is a list of all entities that the integration creates:
