@@ -13,12 +13,14 @@ ble_keyboard:
   name: "MamonTechKeyboard"
   manufacturer_id: "MamonTech"
   battery_level: 50
+  buttons: true
 ```
 
 * **id** (Optional, string): Component ID. Needed for action;
 * **name** (Optional, string): Keyboard name (default: Esp32BleKeyboard);
 * **manufacturer_id** (Optional, string): Keyboard manufacturer (default: Esp32BleKeyboard);
-* **battery_level** (Optional, int): Keyboard battery level (default: 100).
+* **battery_level** (Optional, int): Keyboard battery level (default: 100);
+* **buttons** (Optional, bool): Whether to add separate buttons for [keys](Keys) (default: true).
 
 ### Actions
 
@@ -57,3 +59,20 @@ ble_keyboard.release: my_ble_keyboard
 ```
 
 * **id** (Required, string): Component ID;
+
+#### ble_keyboard.combination
+
+Press a key combination.
+
+```yaml
+ble_keyboard.combination:
+  id: my_ble_keyboard
+  delay: 8
+  keys:
+    - 0x80 # Left CTRL
+    - "a"
+```
+
+* **id** (Required, string): Component ID;
+* **delay** (Required, int): Delay between clicks;
+* **keys** (Required, list[int, string]): Key list;
