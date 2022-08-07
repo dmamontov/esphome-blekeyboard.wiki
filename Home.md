@@ -28,3 +28,4 @@ Custom [esphome](https://esphome.io/) component to implement a virtual BLE keybo
 - [Examples](https://github.com/dmamontov/esphome-blekeyboard/tree/main/examples)
   - [esp32](https://github.com/dmamontov/esphome-blekeyboard/blob/main/examples/esp32.yaml)
   - [esp32c3](https://github.com/dmamontov/esphome-blekeyboard/blob/main/examples/esp32c3.yaml)
+- [Credits](wiki/Credits)
