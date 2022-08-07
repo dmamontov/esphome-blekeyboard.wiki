@@ -13,14 +13,18 @@ ble_keyboard:
   name: "MamonTechKeyboard"
   manufacturer_id: "MamonTech"
   battery_level: 50
+  reconnect: true
   buttons: true
+  use_default_libs: true
 ```
 
 * **id** (Optional, string): Component ID. Needed for action;
 * **name** (Optional, string): Keyboard name (default: Esp32BleKeyboard);
 * **manufacturer_id** (Optional, string): Keyboard manufacturer (default: Esp32BleKeyboard);
 * **battery_level** (Optional, int): Keyboard battery level (default: 100);
-* **buttons** (Optional, bool): Whether to add separate buttons for [keys](Keys) (default: true).
+* **reconnect** (Optional, bool): Automatic reconnect service after disconnecting the device. (default: true);
+* **buttons** (Optional, bool): Whether to add separate buttons for [keys](Keys) (default: true);
+* **use_default_libs** (Optional, bool): Whether to use the arduino standard library. In recent versions of frameworks, they come by default. Actual for _esp32s2_, _esp32s3_, _esp32c3_ and _esp32h2_. (default: true).
 
 ### Actions
 
@@ -85,3 +89,19 @@ ble_keyboard.combination:
 * **id** (Required, string): Component ID;
 * **delay** (Required, int): Delay between clicks;
 * **keys** (Required, list[int, string]): [Key list](Keys). Doesn't support lambda.
+
+#### ble_keyboard.start
+
+Start advertising.
+
+```yaml
+ble_keyboard.start: my_ble_keyboard
+```
+
+#### ble_keyboard.stop
+
+Stop advertising and disable customers.
+
+```yaml
+ble_keyboard.stop: my_ble_keyboard
+```
