@@ -1,3 +1,7 @@
+### Requirements
+* **Board**: esp32, esp32s2, esp32s3, esp32c3 and esp32h2;
+* **Framework**: arduino.
+
 ### Adding a component
 
 ```yaml
