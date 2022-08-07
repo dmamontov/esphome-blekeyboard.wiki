@@ -25,6 +25,6 @@ Custom [esphome](https://esphome.io/) component to implement a virtual BLE keybo
   - [Press CTRL + ALT + DELETE](wiki/Cookbook#press-ctrl--alt--delete)
   - [Press CTRL + A](wiki/Cookbook#press-ctrl--a)
   - [Lock an iPad](wiki/Cookbook#lock-an-ipad)
-- [Example](https://github.com/dmamontov/esphome-blekeyboard/tree/main/examples)
+- [Examples](https://github.com/dmamontov/esphome-blekeyboard/tree/main/examples)
   - [esp32](https://github.com/dmamontov/esphome-blekeyboard/blob/main/examples/esp32.yaml)
   - [esp32c3](https://github.com/dmamontov/esphome-blekeyboard/blob/main/examples/esp32c3.yaml)
